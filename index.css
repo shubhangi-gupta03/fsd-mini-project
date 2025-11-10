@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: black;
+  color: lime;
+}
+
+h1, h2 {
+  color: lime;
+}
+
+button {
+  cursor: pointer;
+}
